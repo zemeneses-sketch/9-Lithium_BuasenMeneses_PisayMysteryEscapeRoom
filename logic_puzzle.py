@@ -1,5 +1,3 @@
-#ps julian pa check if tama pinagagagwa ko huhu
-
 from escape_puzzle import EscapePuzzle
 
 class LogicPuzzle(EscapePuzzle):
