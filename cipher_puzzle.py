@@ -1,4 +1,3 @@
-
 from escape_puzzle import EscapePuzzle
 
 class CipherPuzzle(EscapePuzzle): #inherit from Escapepuzzle >-<
